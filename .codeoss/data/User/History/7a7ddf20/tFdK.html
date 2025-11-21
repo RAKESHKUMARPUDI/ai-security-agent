@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI - Powered Data Security Chat Analyst</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for dark theme contrast and background pattern */
+        
+        /* 1. Subtle Circuit Board/Grid Background for Cyber Security Theme */
+        body {
+            /* radial-gradient creates a subtle dot pattern */
+            background-image: radial-gradient(#1f2937 1px, transparent 0); 
+            background-size: 20px 20px;
+            background-color: #111827; /* Tailwind gray-900 base */
+        }
+
+        /* 2. Custom text colors for severity levels in a dark theme */
+        .severity-high { color: #f87171; font-weight: 600; } /* Red-400 */
+        .severity-medium { color: #fcd34d; font-weight: 600; } /* Amber-300 */
+        .severity-low { color: #34d399; font-weight: 600; } /* Emerald-400 */
+        
+        /* 3. Table styles updated for dark theme contrast */
+        th, td {
+            border: 1px solid #374151; /* gray-700 border */
+            padding: 10px;
+            font-size: 0.9rem;
+            color: #d1d5db; /* gray-300 text */
+        }
+        th {
+            background-color: #1f2937; /* gray-800 background for header */
+            color: #9ca3af; /* gray-400 text for header */
+        }
+        
+        /* 4. Style for the SQL query block in dark theme */
+        pre {
+            background-color: #1f2937; /* gray-800 */
+            padding: 1rem;
+            border-radius: 8px;
+            overflow-x: auto;
+            border: 1px solid #374151; /* gray-700 */
+            color: #e5e7eb; /* gray-200 text */
+        }
+    </style>
+</head>
+<body class="text-gray-100 font-sans p-4 sm:p-8 min-h-screen">
+
+    <div class="max-w-4xl mx-auto">
+        <h1 class="text-4xl font-extrabold text-blue-400 border-b-4 border-gray-700 pb-4 mb-8">
+            <span class="inline-block mr-2 align-middle">
+                <!-- Lucide Icon for Security -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-blue-500"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path></svg>
+            </span>
+            Security Chat Analyst 🤖
+        </h1>
+        
+        <!-- Input and Button Container -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4 mb-8">
+            <input type="text" id="userInput" 
+                   placeholder="E.g., Show me high risk uploads from finance users." 
+                   class="flex-grow w-full p-4 border border-gray-700 bg-gray-700 text-white rounded-xl text-lg 
+                          focus:ring-2 focus:ring-blue-500 focus:border-blue-500 shadow-sm"
+                   onkeydown="if(event.key === 'Enter') sendQuery()">
+            <button onclick="sendQuery()" id="analyzeButton" 
+                    class="w-full sm:w-auto bg-blue-600 text-white px-8 py-4 rounded-xl 
+                           text-lg font-semibold hover:bg-blue-500 transition duration-200 
+                           shadow-lg hover:shadow-xl active:bg-blue-700 disabled:bg-gray-500 disabled:text-gray-300">
+                Analyze
+            </button>
+        </div>
+
+        <!-- Sample Queries Section -->
+        <div class="mb-8 p-4 bg-gray-800 rounded-xl shadow-lg border border-gray-700">
+            <p class="text-sm font-semibold text-gray-400 mb-3 border-b border-gray-700 pb-2">💡 Try these sample queries:</p>
+            <div class="flex flex-wrap gap-3">
+                <button onclick="populateInput('Find top 10 users who tried to upload PCI PII data')" class="text-sm bg-gray-700 hover:bg-gray-600 text-blue-300 px-4 py-2 rounded-full transition duration-150 shadow-md">
+                    Find top 10 users who tried to upload PCI PII data
+                </button>
+                <button onclick="populateInput('What are most 5 risky applications that are being used.')" class="text-sm bg-gray-700 hover:bg-gray-600 text-blue-300 px-4 py-2 rounded-full transition duration-150 shadow-md">
+                    What are most 5 risky applications that are being used.
+                </button>
+                <button onclick="populateInput('Which user is doing suspicious activity?')" class="text-sm bg-gray-700 hover:bg-gray-600 text-blue-300 px-4 py-2 rounded-full transition duration-150 shadow-md">
+                    Which user is doing suspicious activity?
+                </button>
+            </div>
+        </div>
+        
+        <!-- Analysis Output Container -->
+        <div id="output-container" class="bg-gray-800 p-6 sm:p-8 rounded-2xl shadow-2xl border border-gray-700">
+            <h2 class="text-2xl font-bold text-gray-200 mb-4 pb-2 border-b border-gray-700">Analysis Result</h2>
+            <div id="output" class="min-h-[100px]">
+                <p class="text-gray-400">Enter a query above to begin the security analysis.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- ⚠️ REPLACE THIS URL WITH YOUR CLOUD RUN SERVICE URL ⚠️ ---
+        const CLOUD_RUN_URL = "https://security-analyst-agent-446425538478.europe-west1.run.app";
+
+        /**
+         * Populates the user input field with a suggested query.
+         * @param {string} query - The query string to set.
+         */
+        function populateInput(query) {
+            document.getElementById('userInput').value = query;
+            document.getElementById('userInput').focus();
+        }
+
+        /**
+         * Converts the JSON response from the backend into formatted HTML.
+         * Renders output in structured cards for better readability.
+         * @param {object} result - The JSON object returned by the backend.
+         */
+        function renderResult(result) {
+            const outputDiv = document.getElementById('output');
+            outputDiv.innerHTML = ''; // Clear previous content
+
+            if (result.status === 'Error') {
+                outputDiv.innerHTML = `<p class="severity-high text-xl">
+                    <span class="font-bold">ERROR:</span> ${result.message}
+                </p>`;
+                if (result.sql_query) {
+                    outputDiv.innerHTML += `<div class="mt-4"><div class="text-sm font-medium text-gray-400 mb-2">Generated SQL:</div>
+                        <pre><code>${result.sql_query}</code></pre></div>`;
+                }
+                return;
+            }
+
+            // Determine colors and classes based on severity for visual distinction
+            const severity = result.severity ? result.severity.toUpperCase() : 'UNKNOWN';
+            let severityClass = '';
+            let summaryBorderColor = 'border-gray-600';
+
+            switch(severity) {
+                case 'HIGH':
+                    severityClass = 'bg-red-900 text-red-300';
+                    summaryBorderColor = 'border-red-500';
+                    break;
+                case 'MEDIUM':
+                    severityClass = 'bg-yellow-900 text-yellow-300';
+                    summaryBorderColor = 'border-yellow-500';
+                    break;
+                case 'LOW':
+                    severityClass = 'bg-green-900 text-green-300';
+                    summaryBorderColor = 'border-green-500';
+                    break;
+                default:
+                    severityClass = 'bg-gray-700 text-gray-400';
+                    summaryBorderColor = 'border-blue-500';
+                    break;
+            }
+
+            let html = `
+                <!-- Summary Card with Highlighted Border -->
+                <div class="p-4 rounded-lg bg-gray-700 shadow-xl mb-6 border-l-4 ${summaryBorderColor}">
+                    <div class="text-xl font-bold text-gray-100 mb-2 pb-2">Summary & Analysis</div>
+                    <p class="text-gray-300">${result.summary}</p>
+                </div>
+                
+                <!-- Severity & Recommendations Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                    <!-- Severity Pill -->
+                    <div class="p-4 rounded-lg bg-gray-700 shadow-xl flex items-center justify-between col-span-1">
+                        <div class="text-lg font-semibold text-gray-300">Severity:</div>
+                        <span class="text-lg font-bold px-4 py-1 rounded-full ${severityClass} shadow-md">${severity}</span>
+                    </div>
+
+                    <!-- Recommendations List -->
+                    <div class="p-4 rounded-lg bg-gray-700 shadow-xl md:col-span-2">
+                        <div class="text-xl font-bold text-gray-100 mb-2 border-b border-gray-600 pb-2">Actionable Recommendations</div>
+                        <ul class="list-disc list-inside space-y-2 ml-4 text-gray-300">
+                            ${result.recommendations.map(r => `<li>${r}</li>`).join('')}
+                            // NEW CODE (SAFE)
+<ul>
+    ${(result.recommendations || []).map(r => `<li>${r}</li>`).join('')}
+</ul>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- SQL Query Block -->
+                <div class="text-xl font-semibold text-gray-200 mt-6 mb-3">Generated SQL Query</div>
+                <pre class="text-sm"><code>${result.sql_query}</code></pre>
+            `;
+
+            // 2. --- Query Results Table (Raw Security Events) ---
+            if (result.table && result.table.length > 0) {
+                const tableData = result.table;
+                const headers = Object.keys(tableData[0]);
+                
+                let tableHtml = `<div class="text-xl font-semibold text-gray-200 mt-8 mb-3">Raw Security Events (${tableData.length} records)</div>`;
+                
+                tableHtml += '<div class="overflow-x-auto"><table class="w-full text-left border-collapse table-auto">';
+                tableHtml += '<thead><tr class="bg-gray-800 border-b">'; 
+                
+                // Add table headers
+                headers.forEach(header => {
+                    tableHtml += `<th class="text-gray-400 font-bold uppercase tracking-wider">${header.replace(/_/g, ' ')}</th>`; 
+                });
+                tableHtml += '</tr></thead><tbody>';
+
+                // Add table rows
+                tableData.forEach(row => {
+                    tableHtml += '<tr class="hover:bg-gray-700 transition duration-100">';
+                    headers.forEach(header => {
+                        let cellContent = row[header];
+                        let cellClasses = 'text-gray-300';
+                        
+                        // Highlight high risk scores in the table
+                        if (header === 'risk_score' && cellContent > 50) {
+                            cellClasses = 'bg-red-950 font-bold text-red-300';
+                        }
+                        
+                        // Handle null/undefined data gracefully
+                        if (cellContent === null || cellContent === undefined) {
+                            cellContent = 'N/A';
+                            cellClasses += ' text-gray-500';
+                        }
+                        
+                        tableHtml += `<td class="${cellClasses}">${cellContent}</td>`;
+                    });
+                    tableHtml += '</tr>';
+                });
+                tableHtml += '</tbody></table></div>';
+
+                html += tableHtml;
+            } else if (result.status === 'Complete') {
+                html += '<p class="mt-4 text-gray-400">No raw security events were returned matching your criteria.</p>';
+            }
+
+            outputDiv.innerHTML = html;
+        }
+
+
+        async function sendQuery() {
+            const inputElement = document.getElementById('userInput');
+            const outputDiv = document.getElementById('output');
+            const buttonElement = document.getElementById('analyzeButton');
+            const question = inputElement.value.trim();
+
+            if (!question) {
+                outputDiv.innerHTML = "<p class='text-red-500'>Please enter a question to analyze.</p>";
+                return;
+            }
+
+            // Set loading state
+            buttonElement.disabled = true;
+            buttonElement.textContent = "Analyzing...";
+            outputDiv.innerHTML = `
+                <div class="flex items-center space-x-3 text-blue-400">
+                    <svg class="animate-spin h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <p class="font-medium">Processing... Generating SQL, running query, and summarizing results...</p>
+                </div>
+            `;
+
+            try {
+                const response = await fetch(CLOUD_RUN_URL + '/query', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ question: question })
+                });
+
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    throw new Error(`Server returned HTTP ${response.status}: ${errorText.substring(0, 200)}...`);
+                }
+
+                const result = await response.json();
+                renderResult(result);
+
+            } catch (error) {
+                outputDiv.innerHTML = `
+                    <p class="severity-high text-xl">
+                        <span class="font-bold">Connection Error:</span> ${error.message}. Please check your Cloud Run URL and service logs.
+                    </p>
+                `;
+            } finally {
+                // Reset button state
+                buttonElement.disabled = false;
+                buttonElement.textContent = "Analyze";
+            }
+        }
+    </script>
+</body>
+</html>

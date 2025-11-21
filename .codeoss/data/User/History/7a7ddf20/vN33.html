@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Chat Analyst</title>
+    <style>
+        /* Basic modern styling for a better UI */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f7f9;
+        }
+        h1 {
+            color: #1a73e8;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        #userInput, button {
+            padding: 10px 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            margin-right: 10px;
+        }
+        button {
+            background-color: #1a73e8;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+        button:hover {
+            background-color: #0c60d4;
+        }
+        #output-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        .section-header {
+            font-size: 1.2em;
+            color: #333;
+            margin-top: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        .severity-high { color: #d93025; font-weight: bold; }
+        .severity-medium { color: #f9ab00; font-weight: bold; }
+        .severity-low { color: #1e8e3e; font-weight: bold; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+            font-size: 0.9em;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Security Chat Analyst 🤖</h1>
+    
+    <input type="text" id="userInput" placeholder="E.g., Show me high risk uploads from finance users." style="width: 400px;">
+    <button onclick="sendQuery()">Analyze</button>
+    
+    <div id="output-container">
+        <h2>Analysis Result</h2>
+        <div id="output"></div>
+    </div>
+
+    <script>
+        // --- ⚠️ REPLACE THIS URL WITH YOUR CLOUD RUN SERVICE URL ⚠️ ---
+        const CLOUD_RUN_URL = "https://security-analyst-agent-446425538478.europe-west1.run.app";
+
+        /**
+         * Converts the JSON response from the backend into formatted HTML.
+         * @param {object} result - The JSON object returned by the backend.
+         */
+        function renderResult(result) {
+            const outputDiv = document.getElementById('output');
+            outputDiv.innerHTML = ''; // Clear previous content
+
+            if (result.status === 'Error') {
+                outputDiv.innerHTML = `<p class="severity-high">ERROR: ${result.message}</p>`;
+                if (result.sql_query) {
+                    outputDiv.innerHTML += `<p>Generated SQL (If Available): <code>${result.sql_query}</code></p>`;
+                }
+                return;
+            }
+
+            // 1. --- Summary and Recommendations (The LLM/NLP Output) ---
+            
+            // Get severity class for styling
+            const severity = result.severity ? result.severity.toUpperCase() : 'UNKNOWN';
+            const severityClass = `severity-${severity.toLowerCase()}`;
+
+            let html = `
+                <div class="section-header">Summary</div>
+                <p>${result.summary}</p>
+                
+                <div class="section-header">Severity</div>
+                <p><span class="${severityClass}">${severity}</span></p>
+                
+                <div class="section-header">Recommendations</div>
+                <ul>
+                    ${result.recommendations.map(r => `<li>${r}</li>`).join('')}
+                </ul>
+                
+                <div class="section-header">Generated SQL Query</div>
+                <pre style="background-color:#f8f8f8; padding:10px; border:1px solid #ddd;"><code>${result.sql_query}</code></pre>
+            `;
+
+            // 2. --- Query Results Table ---
+            if (result.table && result.table.length > 0) {
+                const tableData = result.table;
+                const headers = Object.keys(tableData[0]);
+                
+                let tableHtml = `<div class="section-header">Raw Security Events (${tableData.length} records)</div>`;
+                tableHtml += '<table><thead><tr>';
+                
+                // Add table headers
+                headers.forEach(header => {
+                    tableHtml += `<th>${header.replace(/_/g, ' ').toUpperCase()}</th>`;
+                });
+                tableHtml += '</tr></thead><tbody>';
+
+                // Add table rows
+                tableData.forEach(row => {
+                    tableHtml += '<tr>';
+                    headers.forEach(header => {
+                        // Simple check to highlight high risk scores
+                        let cellContent = row[header];
+                        let cellStyle = '';
+                        if (header === 'risk_score' && cellContent > 50) {
+                            cellStyle = 'style="background-color: #fff0f0; font-weight: bold;"';
+                        }
+                        
+                        // Handle null/undefined data gracefully
+                        if (cellContent === null || cellContent === undefined) {
+                            cellContent = 'N/A';
+                        }
+                        
+                        tableHtml += `<td ${cellStyle}>${cellContent}</td>`;
+                    });
+                    tableHtml += '</tr>';
+                });
+                tableHtml += '</tbody></table>';
+
+                html += tableHtml;
+            } else if (result.status === 'Complete') {
+                html += '<p>No raw security events were returned matching your criteria.</p>';
+            }
+
+            outputDiv.innerHTML = html;
+        }
+
+
+        async function sendQuery() {
+            const inputElement = document.getElementById('userInput');
+            const outputDiv = document.getElementById('output'); // Reference the DIV inside the container
+            const question = inputElement.value.trim();
+
+            if (!question) {
+                outputDiv.innerHTML = "<p>Please enter a question.</p>";
+                return;
+            }
+
+            outputDiv.innerHTML = "<p style='color: #1a73e8;'>Processing... Generating SQL, running query, and summarizing results...</p>";
+
+            try {
+                const response = await fetch(CLOUD_RUN_URL + '/query', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ question: question })
+                });
+
+                // Check for HTTP errors (e.g., 500 server error)
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    throw new Error(`Server returned HTTP ${response.status}: ${errorText.substring(0, 200)}...`);
+                }
+
+                const result = await response.json();
+                
+                // Call the new formatting function
+                renderResult(result);
+
+            } catch (error) {
+                // Network error (Failed to fetch) or HTTP error caught here
+                outputDiv.innerHTML = `<p class="severity-high">Connection Error: ${error.message}. Please check your Cloud Run service logs for internal errors.</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

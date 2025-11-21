@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Chat Analyst</title>
+</head>
+<body>
+    <h1>Ask the Security Analyst</h1>
+    
+    <input type="text" id="userInput" placeholder="E.g., Show me high risk uploads from finance users." style="width: 400px;">
+    <button onclick="sendQuery()">Analyze</button>
+    
+    <hr>
+    
+    <h2>Analysis Result</h2>
+    <pre id="output"></pre>
+    <script>
+        // --- ⚠️ REPLACE THIS URL WITH YOUR CLOUD RUN SERVICE URL ⚠️ ---
+        const CLOUD_RUN_URL = "https://security-analyst-agent-446425538478.europe-west1.run.app";
+
+        async function sendQuery() {
+            const inputElement = document.getElementById('userInput');
+            const outputElement = document.getElementById('output');
+            const question = inputElement.value.trim();
+
+            if (!question) {
+                outputElement.textContent = "Please enter a question.";
+                return;
+            }
+
+            outputElement.textContent = "Processing... Generating SQL, running query, and summarizing results...";
+
+            try {
+                const response = await fetch(CLOUD_RUN_URL + '/query', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ question: question })
+                });
+
+                const result = await response.json();
+                
+                // Display the structured JSON output nicely
+                outputElement.textContent = JSON.stringify(result, null, 4);
+
+            } catch (error) {
+                outputElement.textContent = `Error connecting to backend: ${error}. Check your Cloud Run service logs.`;
+            }
+        }
+    </script>
+</body>
+</html>

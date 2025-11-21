@@ -1,0 +1,164 @@
+2025-11-21 02:42:11.301 [warning] Dir "/home/rakeshpudi43/Test/.pixi/envs" is not watchable (directory does not exist)
+2025-11-21 02:42:11.301 [info] Python interpreter path: /bin/python
+2025-11-21 02:42:11.398 [info] > pyenv which python
+2025-11-21 02:42:11.398 [info] cwd: .
+2025-11-21 02:42:15.876 [info] Starting Jedi language server for Test.
+2025-11-21 02:46:01.393 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rakeshpudi43/Test/requirements.txt
+2025-11-21 02:46:01.393 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./requirements.txt
+2025-11-21 02:51:21.880 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:51:29.912 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:51:32.552 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:51:43.611 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:51:45.676 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:51:48.682 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:52:46.071 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:53:47.100 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 02:55:51.730 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 02:56:48.802 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 02:56:57.111 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 03:47:23.634 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 03:47:26.238 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 03:47:48.667 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 03:48:31.457 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:48:45.503 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:13.193 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:15.373 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:21.572 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:27.211 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:29.956 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:38.992 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:41.857 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:43.932 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:45.539 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:47.079 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:48.314 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:49.709 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:53.011 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:54.839 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:49:58.695 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:11.381 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:22.583 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:33.548 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:34.850 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:44.851 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:51.192 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:53.115 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:50:55.340 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:51:00.508 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:51:23.878 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 03:52:00.275 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/app.py
+2025-11-21 04:38:23.688 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:38:24.909 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:38:38.672 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:39:48.810 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:39:50.915 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:01.325 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:10.624 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:15.336 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:17.178 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:20.228 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:23.163 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:26.578 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:35.645 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:41.409 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:47.943 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:51.982 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:40:56.047 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:41:03.418 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:41:28.056 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:41:30.483 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:41:34.129 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:28.536 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:31.769 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:39.649 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:44.653 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:47.480 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:49.849 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:54.254 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:42:55.372 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:48:34.346 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:48:37.121 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:48:40.043 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:48:55.084 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:54:55.053 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 04:54:56.618 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:39:08.211 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:39:59.461 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:40:03.407 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:40:51.305 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:00.375 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:15.913 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:18.095 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:23.297 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:27.859 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:29.336 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:36.603 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:39.751 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:44.486 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:49.397 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:41:58.209 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 05:42:07.112 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-21 07:19:57.130 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rakeshpudi43/Test/ai-security-agent/requirements.txt
+2025-11-21 07:19:57.130 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./ai-security-agent/requirements.txt
+2025-11-21 07:59:25.852 [info] Running installed packages checker:  {
+  id: '/bin/python',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '',
+  path: '/bin/python',
+  architecture: 3,
+  sysVersion: '3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]',
+  version: {
+    raw: '3.12.3',
+    major: 3,
+    minor: 12,
+    patch: 3,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.12.3 64-bit',
+  detailedDisplayName: 'Python 3.12.3 64-bit',
+  type: undefined
+} /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py /home/rakeshpudi43/Test/requirements.txt
+2025-11-21 07:59:25.852 [info] > /bin/python /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/installed_check.py ./requirements.txt

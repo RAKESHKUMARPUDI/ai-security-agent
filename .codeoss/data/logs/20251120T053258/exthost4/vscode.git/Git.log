@@ -1,0 +1,62 @@
+2025-11-20 06:21:25.457 [info] [main] Log level: Info
+2025-11-20 06:21:25.457 [info] [main] Validating found git in: "git"
+2025-11-20 06:21:25.458 [info] [main] Using git "2.43.0" from "git"
+2025-11-20 06:21:25.458 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-20 06:21:25.458 [info] > git rev-parse --show-toplevel [588ms]
+2025-11-20 06:21:25.458 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:25.458 [info] > git rev-parse --show-toplevel [88ms]
+2025-11-20 06:21:25.458 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2626ms]
+2025-11-20 06:21:25.458 [info] [Model][openRepository] Opened repository (path): /home/rakeshpudi43/accelerate-ai-lab3-starter
+2025-11-20 06:21:25.458 [info] [Model][openRepository] Opened repository (real path): /home/rakeshpudi43/accelerate-ai-lab3-starter
+2025-11-20 06:21:25.458 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-20 06:21:25.513 [info] > git config --get commit.template [45ms]
+2025-11-20 06:21:25.541 [info] > git rev-parse --show-toplevel [65ms]
+2025-11-20 06:21:25.541 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:25.753 [info] > git rev-parse --show-toplevel [172ms]
+2025-11-20 06:21:25.754 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:25.754 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [187ms]
+2025-11-20 06:21:25.783 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 06:21:25.804 [info] > git rev-parse refs/remotes/origin/main [21ms]
+2025-11-20 06:21:25.825 [info] > git rev-parse --show-toplevel [50ms]
+2025-11-20 06:21:25.825 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:25.840 [info] > git status -z -uall [27ms]
+2025-11-20 06:21:25.841 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2025-11-20 06:21:25.903 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [45ms]
+2025-11-20 06:21:25.925 [info] > git rev-parse --show-toplevel [91ms]
+2025-11-20 06:21:25.925 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:26.030 [info] > git config --get --local branch.main.vscode-merge-base [106ms]
+2025-11-20 06:21:26.048 [info] > git config --get commit.template [174ms]
+2025-11-20 06:21:26.081 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [34ms]
+2025-11-20 06:21:26.096 [info] > git rev-parse --show-toplevel [142ms]
+2025-11-20 06:21:26.097 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:26.126 [info] > git rev-parse --show-toplevel [8ms]
+2025-11-20 06:21:26.126 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:26.127 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [18ms]
+2025-11-20 06:21:26.127 [info] > git merge-base refs/heads/main refs/remotes/origin/main [32ms]
+2025-11-20 06:21:26.156 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 06:21:26.158 [info] > git rev-parse --show-toplevel [12ms]
+2025-11-20 06:21:26.158 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:26.159 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-20 06:21:26.159 [info] > git diff --name-status -z --diff-filter=ADMR 6db4c82825871736b816d4684c54ab35b0725a36...refs/remotes/origin/main [23ms]
+2025-11-20 06:21:26.169 [info] > git rev-parse refs/remotes/origin/main [14ms]
+2025-11-20 06:21:26.214 [info] > git status -z -uall [37ms]
+2025-11-20 06:21:26.214 [info] > git check-ignore -v -z --stdin [7ms]
+2025-11-20 06:21:26.216 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [30ms]
+2025-11-20 06:21:26.221 [info] > git rev-parse --show-toplevel [53ms]
+2025-11-20 06:21:26.221 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:26.285 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 06:21:26.285 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 06:21:26.333 [info] > git show --textconv :adk-agent/Dockerfile [18ms]
+2025-11-20 06:21:26.333 [info] > git ls-files --stage -- adk-agent/Dockerfile [7ms]
+2025-11-20 06:21:26.350 [info] > git cat-file -s e29fad5a0029b0eb4f307dc72991b87ef8b018a1 [7ms]
+2025-11-20 06:21:26.947 [info] > git blame --root --incremental 6db4c82825871736b816d4684c54ab35b0725a36 -- adk-agent/Dockerfile [5ms]

@@ -1,0 +1,226 @@
+2025-11-20 09:53:17.431 [info] [main] Log level: Info
+2025-11-20 09:53:17.431 [info] [main] Validating found git in: "git"
+2025-11-20 09:53:17.431 [info] [main] Using git "2.43.0" from "git"
+2025-11-20 09:53:17.431 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-20 09:53:17.431 [info] > git rev-parse --show-toplevel [380ms]
+2025-11-20 09:53:17.431 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.431 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 09:53:17.431 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.432 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 09:53:17.432 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.440 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 09:53:17.440 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.447 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 09:53:17.447 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.453 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-20 09:53:17.453 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.459 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 09:53:17.459 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.465 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 09:53:17.465 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:17.670 [info] > git rev-parse --show-toplevel [178ms]
+2025-11-20 09:53:17.671 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:18.038 [info] > git rev-parse --show-toplevel [331ms]
+2025-11-20 09:53:20.137 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2077ms]
+2025-11-20 09:53:20.150 [info] [Model][openRepository] Opened repository (path): /home/rakeshpudi43/accelerate-ai-lab3-starter
+2025-11-20 09:53:20.150 [info] [Model][openRepository] Opened repository (real path): /home/rakeshpudi43/accelerate-ai-lab3-starter
+2025-11-20 09:53:20.150 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-20 09:53:20.152 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-20 09:53:20.367 [info] > git rev-parse --show-toplevel [175ms]
+2025-11-20 09:53:20.367 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 09:53:20.368 [info] > git config --get commit.template [188ms]
+2025-11-20 09:53:20.426 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2025-11-20 09:53:20.441 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 09:53:20.443 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 09:53:20.464 [info] > git status -z -uall [12ms]
+2025-11-20 09:53:20.470 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-11-20 09:53:20.502 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [13ms]
+2025-11-20 09:53:20.524 [info] > git config --get commit.template [23ms]
+2025-11-20 09:53:20.526 [info] > git config --get --local branch.main.vscode-merge-base [16ms]
+2025-11-20 09:53:20.543 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 09:53:20.544 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [10ms]
+2025-11-20 09:53:20.560 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 09:53:20.598 [info] > git merge-base refs/heads/main refs/remotes/origin/main [46ms]
+2025-11-20 09:53:20.632 [info] > git diff --name-status -z --diff-filter=ADMR 6db4c82825871736b816d4684c54ab35b0725a36...refs/remotes/origin/main [25ms]
+2025-11-20 09:53:20.633 [info] > git rev-parse refs/remotes/origin/main [73ms]
+2025-11-20 09:53:20.655 [info] > git status -z -uall [13ms]
+2025-11-20 09:53:20.660 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [9ms]
+2025-11-20 09:53:20.776 [info] > git check-ignore -v -z --stdin [5ms]
+2025-11-20 10:06:08.578 [info] > git check-ignore -v -z --stdin [1ms]
+2025-11-20 10:34:45.281 [info] > git show --textconv :README.md [14ms]
+2025-11-20 10:34:45.283 [info] > git ls-files --stage -- README.md [4ms]
+2025-11-20 10:34:45.293 [info] > git cat-file -s 3e2c5dd0373a054bba652791f45b7103b7610dd4 [3ms]
+2025-11-20 10:35:14.968 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 10:35:14.968 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 10:35:19.932 [info] > git show --textconv :ollama-backend/Dockerfile [7ms]
+2025-11-20 10:35:19.933 [info] > git ls-files --stage -- ollama-backend/Dockerfile [2ms]
+2025-11-20 10:35:19.942 [info] > git cat-file -s 7fdef581f75aa57af7df5b14da11e2d67483df4c [2ms]
+2025-11-20 10:35:20.082 [info] > git blame --root --incremental 6db4c82825871736b816d4684c54ab35b0725a36 -- ollama-backend/Dockerfile [4ms]
+2025-11-20 10:35:27.393 [info] > git show --textconv :adk-agent/pyproject.toml [8ms]
+2025-11-20 10:35:27.394 [info] > git ls-files --stage -- adk-agent/pyproject.toml [4ms]
+2025-11-20 10:35:27.403 [info] > git cat-file -s ed04e939f63b0a34ed83b60d9d9b9651dcc08bea [2ms]
+2025-11-20 10:35:40.835 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-20 10:35:45.019 [info] > git show --textconv :README.md [8ms]
+2025-11-20 10:35:45.020 [info] > git ls-files --stage -- README.md [2ms]
+2025-11-20 10:35:45.028 [info] > git cat-file -s 3e2c5dd0373a054bba652791f45b7103b7610dd4 [2ms]
+2025-11-20 10:35:49.466 [info] > git show --textconv :adk-agent/production_agent/__init__.py [13ms]
+2025-11-20 10:35:49.466 [info] > git ls-files --stage -- adk-agent/production_agent/__init__.py [2ms]
+2025-11-20 10:35:49.571 [info] > git cat-file -s 0a2669d7a25a137ae4164f2460f3c4db756c2e43 [92ms]
+2025-11-20 10:35:49.801 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-20 10:35:49.801 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 10:35:51.413 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-20 10:35:51.413 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-20 10:39:46.067 [info] > git show --textconv :ollama-backend/Dockerfile [9ms]
+2025-11-20 10:39:46.068 [info] > git ls-files --stage -- ollama-backend/Dockerfile [2ms]
+2025-11-20 10:39:46.077 [info] > git cat-file -s 7fdef581f75aa57af7df5b14da11e2d67483df4c [2ms]
+2025-11-20 10:39:51.953 [info] > git show --textconv :adk-agent/pyproject.toml [7ms]
+2025-11-20 10:39:51.955 [info] > git ls-files --stage -- adk-agent/pyproject.toml [2ms]
+2025-11-20 10:39:51.963 [info] > git cat-file -s ed04e939f63b0a34ed83b60d9d9b9651dcc08bea [1ms]
+2025-11-20 10:39:53.690 [info] > git blame --root --incremental 6db4c82825871736b816d4684c54ab35b0725a36 -- adk-agent/pyproject.toml [3ms]
+2025-11-20 10:41:30.613 [info] > git config --get commit.template [8ms]
+2025-11-20 10:41:30.614 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 10:41:30.621 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 10:41:30.623 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 10:41:30.641 [info] > git status -z -uall [11ms]
+2025-11-20 10:41:30.642 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-20 10:41:36.735 [info] > git config --get commit.template [7ms]
+2025-11-20 10:41:36.737 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 10:41:36.743 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 10:41:36.744 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 10:41:36.757 [info] > git status -z -uall [7ms]
+2025-11-20 10:41:36.758 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 10:58:29.473 [info] > git show --textconv :adk-agent/production_agent/agent.py [13ms]
+2025-11-20 10:58:29.475 [info] > git ls-files --stage -- adk-agent/production_agent/agent.py [3ms]
+2025-11-20 10:58:29.489 [info] > git cat-file -s da06f8a1db8c1c3b841257f353ad97b1f7fd88dd [3ms]
+2025-11-20 10:58:30.009 [info] > git blame --root --incremental 6db4c82825871736b816d4684c54ab35b0725a36 -- adk-agent/production_agent/agent.py [4ms]
+2025-11-20 11:01:37.402 [info] > git config --get commit.template [13ms]
+2025-11-20 11:01:37.403 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:01:37.415 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:01:37.416 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:01:37.444 [info] > git status -z -uall [16ms]
+2025-11-20 11:01:37.447 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-20 11:02:47.740 [info] > git config --get commit.template [13ms]
+2025-11-20 11:02:47.741 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:02:47.752 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:02:47.756 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-11-20 11:02:47.783 [info] > git status -z -uall [15ms]
+2025-11-20 11:02:47.785 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-20 11:02:57.611 [info] > git config --get commit.template [14ms]
+2025-11-20 11:02:57.612 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:02:57.623 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:02:57.625 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:02:57.649 [info] > git status -z -uall [13ms]
+2025-11-20 11:02:57.651 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-20 11:03:02.679 [info] > git config --get commit.template [12ms]
+2025-11-20 11:03:02.680 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:03:02.690 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:03:02.692 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:03:02.713 [info] > git status -z -uall [12ms]
+2025-11-20 11:03:02.715 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-20 11:03:08.187 [info] > git config --get commit.template [12ms]
+2025-11-20 11:03:08.188 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:03:08.199 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:03:08.200 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:03:08.220 [info] > git status -z -uall [10ms]
+2025-11-20 11:03:08.221 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:03:17.669 [info] > git config --get commit.template [14ms]
+2025-11-20 11:03:17.670 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:03:17.683 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:03:17.685 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:03:17.710 [info] > git status -z -uall [13ms]
+2025-11-20 11:03:17.711 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:03:22.740 [info] > git config --get commit.template [13ms]
+2025-11-20 11:03:22.741 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:03:22.752 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:03:22.754 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:03:22.775 [info] > git status -z -uall [11ms]
+2025-11-20 11:03:22.776 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:03:42.475 [info] > git config --get commit.template [8ms]
+2025-11-20 11:03:42.476 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-11-20 11:03:42.483 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:03:42.484 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:03:42.500 [info] > git status -z -uall [9ms]
+2025-11-20 11:03:42.501 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:03:47.521 [info] > git config --get commit.template [8ms]
+2025-11-20 11:03:47.522 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:03:47.529 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:03:47.530 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:03:47.544 [info] > git status -z -uall [8ms]
+2025-11-20 11:03:47.546 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-20 11:06:07.798 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-20 11:06:07.917 [info] > git show --textconv :adk-agent/production_agent/app.py [9ms]
+2025-11-20 11:06:07.925 [info] > git ls-files --stage -- adk-agent/production_agent/app.py [9ms]
+2025-11-20 11:06:07.933 [info] > git hash-object -t tree /dev/null [9ms]
+2025-11-20 11:06:07.933 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/accelerate-ai-lab3-starter/adk-agent/production_agent/app.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2Faccelerate-ai-lab3-starter%2Fadk-agent%2Fproduction_agent%2Fapp.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-20 11:06:07.944 [info] > git hash-object -t tree /dev/null [12ms]
+2025-11-20 11:06:07.944 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/accelerate-ai-lab3-starter/adk-agent/production_agent/app.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2Faccelerate-ai-lab3-starter%2Fadk-agent%2Fproduction_agent%2Fapp.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-20 11:06:08.347 [info] > git config --get commit.template [8ms]
+2025-11-20 11:06:08.348 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:06:08.356 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:06:08.357 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:06:08.372 [info] > git status -z -uall [8ms]
+2025-11-20 11:06:08.373 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:06:13.395 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:06:13.395 [info] > git config --get commit.template [10ms]
+2025-11-20 11:06:13.402 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:06:13.403 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:06:13.417 [info] > git status -z -uall [7ms]
+2025-11-20 11:06:13.419 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-20 11:07:43.380 [info] > git show --textconv :adk-agent/production_agent/requirements.txt [8ms]
+2025-11-20 11:07:43.380 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/accelerate-ai-lab3-starter/adk-agent/production_agent/requirements.txt.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2Faccelerate-ai-lab3-starter%2Fadk-agent%2Fproduction_agent%2Frequirements.txt%22%2C%22ref%22%3A%22%22%7D
+2025-11-20 11:07:43.381 [info] > git ls-files --stage -- adk-agent/production_agent/requirements.txt [2ms]
+2025-11-20 11:07:43.381 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/accelerate-ai-lab3-starter/adk-agent/production_agent/requirements.txt.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2Faccelerate-ai-lab3-starter%2Fadk-agent%2Fproduction_agent%2Frequirements.txt%22%2C%22ref%22%3A%22%22%7D
+2025-11-20 11:07:43.411 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-20 11:07:43.973 [info] > git config --get commit.template [2ms]
+2025-11-20 11:07:43.982 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:07:43.988 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:07:43.990 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:07:44.004 [info] > git status -z -uall [8ms]
+2025-11-20 11:07:44.005 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:08:09.015 [info] > git config --get commit.template [9ms]
+2025-11-20 11:08:09.016 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:08:09.023 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:08:09.024 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:08:09.041 [info] > git status -z -uall [10ms]
+2025-11-20 11:08:09.041 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-20 11:08:14.060 [info] > git config --get commit.template [8ms]
+2025-11-20 11:08:14.061 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:08:14.068 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:08:14.070 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:08:14.084 [info] > git status -z -uall [8ms]
+2025-11-20 11:08:14.085 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:13:22.606 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-20 11:13:35.752 [info] > git config --get commit.template [7ms]
+2025-11-20 11:13:35.754 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2025-11-20 11:13:35.760 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:13:35.762 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-11-20 11:13:35.776 [info] > git status -z -uall [8ms]
+2025-11-20 11:13:35.777 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-20 11:13:43.781 [info] > git config --get commit.template [9ms]
+2025-11-20 11:13:43.783 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-11-20 11:13:43.790 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:13:43.798 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-11-20 11:13:43.818 [info] > git status -z -uall [11ms]
+2025-11-20 11:13:43.820 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-20 11:13:44.211 [info] > git show --textconv :adk-agent/production_agent/agent.py [9ms]
+2025-11-20 11:13:44.212 [info] > git ls-files --stage -- adk-agent/production_agent/agent.py [2ms]
+2025-11-20 11:13:44.221 [info] > git cat-file -s da06f8a1db8c1c3b841257f353ad97b1f7fd88dd [2ms]
+2025-11-20 11:13:55.949 [info] > git config --get commit.template [8ms]
+2025-11-20 11:13:55.951 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-11-20 11:13:55.957 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/rakeshpudi43/accelerate-ai-lab3-starter/.git/refs/remotes/origin/main'
+2025-11-20 11:13:55.958 [info] > git rev-parse refs/remotes/origin/main [1ms]
+2025-11-20 11:13:55.972 [info] > git status -z -uall [8ms]
+2025-11-20 11:13:55.975 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]

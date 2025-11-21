@@ -1,0 +1,24 @@
+2025-11-21 02:35:27.644 [info] 
+
+
+
+
+2025-11-21 02:35:27.644 [info] Extension host agent started.
+2025-11-21 02:35:30.287 [info] [127.0.0.1][1feb6d2e][ManagementConnection] New connection established.
+2025-11-21 02:35:30.421 [info] [127.0.0.1][76614540][ExtensionHostConnection] New connection established.
+2025-11-21 02:35:31.562 [info] [127.0.0.1][76614540][ExtensionHostConnection] <1921> Launched Extension Host Process.
+2025-11-21 02:41:59.649 [info] [127.0.0.1][1feb6d2e][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-21 02:41:59.854 [info] [127.0.0.1][76614540][ExtensionHostConnection] <1921> Extension Host Process exited with code: 0, signal: null.
+2025-11-21 02:42:05.948 [info] [127.0.0.1][f8e82322][ManagementConnection] New connection established.
+2025-11-21 02:42:06.171 [info] [127.0.0.1][b7c44f53][ExtensionHostConnection] New connection established.
+2025-11-21 02:42:06.177 [info] [127.0.0.1][b7c44f53][ExtensionHostConnection] <2532> Launched Extension Host Process.
+2025-11-21 03:07:14.660 [info] [127.0.0.1][f8e82322][ManagementConnection] The client has reconnected.
+2025-11-21 03:07:14.663 [info] [127.0.0.1][b7c44f53][ExtensionHostConnection] The client has reconnected.
+2025-11-21 03:28:17.809 [info] [127.0.0.1][f8e82322][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-21 03:42:46.955 [info] [127.0.0.1][f8e82322][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-21 03:42:46.956 [info] [127.0.0.1][f8e82322][ManagementConnection] The client has reconnected.
+2025-11-21 03:42:47.073 [info] [127.0.0.1][b7c44f53][ExtensionHostConnection] The client has reconnected.
+2025-11-21 07:42:37.891 [info] [127.0.0.1][f8e82322][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-21 07:50:21.678 [info] [127.0.0.1][f8e82322][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-21 07:50:21.678 [info] [127.0.0.1][b7c44f53][ExtensionHostConnection] The client has reconnected.
+2025-11-21 07:50:31.014 [info] [127.0.0.1][f8e82322][ManagementConnection] The client has reconnected.

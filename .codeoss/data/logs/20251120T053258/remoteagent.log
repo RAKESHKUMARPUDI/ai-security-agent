@@ -1,0 +1,155 @@
+2025-11-20 05:32:58.281 [info] 
+
+
+
+
+2025-11-20 05:32:58.296 [info] Extension host agent started.
+2025-11-20 05:33:01.158 [info] [127.0.0.1][fbf64def][ManagementConnection] New connection established.
+2025-11-20 05:33:01.160 [info] [127.0.0.1][93bb926f][ExtensionHostConnection] New connection established.
+2025-11-20 05:33:01.874 [info] [127.0.0.1][93bb926f][ExtensionHostConnection] <1367> Launched Extension Host Process.
+2025-11-20 05:36:34.069 [info] [127.0.0.1][fbf64def][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 05:36:34.260 [info] [127.0.0.1][93bb926f][ExtensionHostConnection] <1367> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 05:36:36.104 [info] [127.0.0.1][8f211302][ManagementConnection] New connection established.
+2025-11-20 05:36:36.149 [info] [127.0.0.1][ba9bf6f5][ExtensionHostConnection] New connection established.
+2025-11-20 05:36:36.153 [info] [127.0.0.1][ba9bf6f5][ExtensionHostConnection] <2608> Launched Extension Host Process.
+2025-11-20 05:39:53.529 [info] [127.0.0.1][01ee84d8][ManagementConnection] New connection established.
+2025-11-20 05:39:53.643 [info] [127.0.0.1][478ed5ad][ExtensionHostConnection] New connection established.
+2025-11-20 05:39:53.647 [info] [127.0.0.1][478ed5ad][ExtensionHostConnection] <2840> Launched Extension Host Process.
+2025-11-20 05:39:55.417 [warning] RequestStore#acceptReply was called without receiving a matching request 73
+2025-11-20 05:39:55.418 [warning] RequestStore#acceptReply was called without receiving a matching request 74
+2025-11-20 05:39:55.418 [warning] RequestStore#acceptReply was called without receiving a matching request 75
+2025-11-20 05:39:55.418 [warning] RequestStore#acceptReply was called without receiving a matching request 76
+2025-11-20 05:39:55.418 [warning] RequestStore#acceptReply was called without receiving a matching request 77
+2025-11-20 05:39:55.418 [warning] RequestStore#acceptReply was called without receiving a matching request 78
+2025-11-20 05:39:55.418 [warning] RequestStore#acceptReply was called without receiving a matching request 79
+2025-11-20 05:39:55.419 [warning] RequestStore#acceptReply was called without receiving a matching request 80
+2025-11-20 05:39:55.419 [warning] RequestStore#acceptReply was called without receiving a matching request 81
+2025-11-20 05:39:55.419 [warning] RequestStore#acceptReply was called without receiving a matching request 82
+2025-11-20 05:39:55.419 [warning] RequestStore#acceptReply was called without receiving a matching request 83
+2025-11-20 05:39:55.419 [warning] RequestStore#acceptReply was called without receiving a matching request 84
+2025-11-20 05:42:31.156 [warning] RequestStore#acceptReply was called without receiving a matching request 85
+2025-11-20 05:42:31.156 [warning] RequestStore#acceptReply was called without receiving a matching request 86
+2025-11-20 05:42:31.156 [warning] RequestStore#acceptReply was called without receiving a matching request 87
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 88
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 89
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 90
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 91
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 92
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 93
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 94
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 95
+2025-11-20 05:42:31.157 [warning] RequestStore#acceptReply was called without receiving a matching request 96
+2025-11-20 05:54:02.168 [warning] RequestStore#acceptReply was called without receiving a matching request 97
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 98
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 99
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 100
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 101
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 102
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 103
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 104
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 105
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 106
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 107
+2025-11-20 05:54:02.169 [warning] RequestStore#acceptReply was called without receiving a matching request 108
+2025-11-20 06:12:31.711 [info] [127.0.0.1][8f211302][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 06:12:31.877 [info] [127.0.0.1][ba9bf6f5][ExtensionHostConnection] <2608> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 06:21:18.549 [info] [127.0.0.1][f2f65eab][ManagementConnection] New connection established.
+2025-11-20 06:21:18.551 [info] [127.0.0.1][9df04c94][ExtensionHostConnection] New connection established.
+2025-11-20 06:21:18.558 [info] [127.0.0.1][9df04c94][ExtensionHostConnection] <4769> Launched Extension Host Process.
+2025-11-20 06:21:20.765 [warning] RequestStore#acceptReply was called without receiving a matching request 109
+2025-11-20 06:21:20.765 [warning] RequestStore#acceptReply was called without receiving a matching request 110
+2025-11-20 06:21:20.765 [warning] RequestStore#acceptReply was called without receiving a matching request 111
+2025-11-20 06:21:20.765 [warning] RequestStore#acceptReply was called without receiving a matching request 112
+2025-11-20 06:21:20.765 [warning] RequestStore#acceptReply was called without receiving a matching request 113
+2025-11-20 06:21:20.765 [warning] RequestStore#acceptReply was called without receiving a matching request 114
+2025-11-20 06:21:20.766 [warning] RequestStore#acceptReply was called without receiving a matching request 115
+2025-11-20 06:21:20.766 [warning] RequestStore#acceptReply was called without receiving a matching request 116
+2025-11-20 06:21:20.766 [warning] RequestStore#acceptReply was called without receiving a matching request 117
+2025-11-20 06:21:20.766 [warning] RequestStore#acceptReply was called without receiving a matching request 118
+2025-11-20 06:21:20.766 [warning] RequestStore#acceptReply was called without receiving a matching request 119
+2025-11-20 06:21:20.766 [warning] RequestStore#acceptReply was called without receiving a matching request 120
+2025-11-20 06:21:23.324 [warning] RequestStore#acceptReply was called without receiving a matching request 121
+2025-11-20 06:21:23.324 [warning] RequestStore#acceptReply was called without receiving a matching request 122
+2025-11-20 06:21:23.324 [warning] RequestStore#acceptReply was called without receiving a matching request 123
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 124
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 125
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 126
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 127
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 128
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 129
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 130
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 131
+2025-11-20 06:21:23.325 [warning] RequestStore#acceptReply was called without receiving a matching request 132
+2025-11-20 06:24:33.916 [info] [127.0.0.1][f2f65eab][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 06:24:34.087 [info] [127.0.0.1][9df04c94][ExtensionHostConnection] <4769> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 06:25:37.983 [info] [127.0.0.1][ff391779][ManagementConnection] New connection established.
+2025-11-20 06:25:37.985 [info] [127.0.0.1][89ab5210][ExtensionHostConnection] New connection established.
+2025-11-20 06:25:37.989 [info] [127.0.0.1][89ab5210][ExtensionHostConnection] <10451> Launched Extension Host Process.
+2025-11-20 06:25:40.399 [warning] RequestStore#acceptReply was called without receiving a matching request 133
+2025-11-20 06:25:40.399 [warning] RequestStore#acceptReply was called without receiving a matching request 134
+2025-11-20 06:25:40.399 [warning] RequestStore#acceptReply was called without receiving a matching request 135
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 136
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 137
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 138
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 139
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 140
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 141
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 142
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 143
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 144
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 145
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 146
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 147
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 148
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 149
+2025-11-20 06:25:40.400 [warning] RequestStore#acceptReply was called without receiving a matching request 150
+2025-11-20 06:25:40.401 [warning] RequestStore#acceptReply was called without receiving a matching request 151
+2025-11-20 06:25:40.401 [warning] RequestStore#acceptReply was called without receiving a matching request 152
+2025-11-20 06:25:40.401 [warning] RequestStore#acceptReply was called without receiving a matching request 153
+2025-11-20 06:25:40.401 [warning] RequestStore#acceptReply was called without receiving a matching request 154
+2025-11-20 06:25:40.401 [warning] RequestStore#acceptReply was called without receiving a matching request 155
+2025-11-20 06:25:40.401 [warning] RequestStore#acceptReply was called without receiving a matching request 156
+2025-11-20 06:25:41.723 [warning] RequestStore#acceptReply was called without receiving a matching request 157
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 158
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 159
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 160
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 161
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 162
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 163
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 164
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 165
+2025-11-20 06:25:41.724 [warning] RequestStore#acceptReply was called without receiving a matching request 166
+2025-11-20 06:25:41.725 [warning] RequestStore#acceptReply was called without receiving a matching request 167
+2025-11-20 06:25:41.725 [warning] RequestStore#acceptReply was called without receiving a matching request 168
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 169
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 170
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 171
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 172
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 173
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 174
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 175
+2025-11-20 06:25:45.223 [warning] RequestStore#acceptReply was called without receiving a matching request 176
+2025-11-20 06:25:45.224 [warning] RequestStore#acceptReply was called without receiving a matching request 177
+2025-11-20 06:25:45.224 [warning] RequestStore#acceptReply was called without receiving a matching request 178
+2025-11-20 06:25:45.224 [warning] RequestStore#acceptReply was called without receiving a matching request 179
+2025-11-20 06:25:45.224 [warning] RequestStore#acceptReply was called without receiving a matching request 180
+2025-11-20 06:33:31.126 [warning] RequestStore#acceptReply was called without receiving a matching request 181
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 182
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 183
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 184
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 185
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 186
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 187
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 188
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 189
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 190
+2025-11-20 06:33:31.127 [warning] RequestStore#acceptReply was called without receiving a matching request 191
+2025-11-20 06:33:31.128 [warning] RequestStore#acceptReply was called without receiving a matching request 192
+2025-11-20 07:28:58.490 [info] [127.0.0.1][01ee84d8][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-20 07:28:58.585 [info] [127.0.0.1][ff391779][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-11-20 07:51:51.808 [info] [127.0.0.1][01ee84d8][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-20 07:51:51.809 [info] [127.0.0.1][ff391779][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-11-20 07:51:51.810 [info] [127.0.0.1][478ed5ad][ExtensionHostConnection] The client has reconnected.
+2025-11-20 07:51:51.843 [info] [127.0.0.1][01ee84d8][ManagementConnection] The client has reconnected.
+2025-11-20 07:51:51.918 [info] [127.0.0.1][ff391779][ManagementConnection] The client has reconnected.
+2025-11-20 07:51:52.081 [info] [127.0.0.1][89ab5210][ExtensionHostConnection] The client has reconnected.

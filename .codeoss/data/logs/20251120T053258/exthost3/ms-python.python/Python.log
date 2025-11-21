@@ -1,0 +1,13 @@
+2025-11-20 05:54:01.887 [warning] Dir "/home/rakeshpudi43/.pixi/envs" is not watchable (directory does not exist)
+2025-11-20 05:54:01.962 [info] Starting Environment refresh
+2025-11-20 05:54:01.984 [info] > hatch env show --json
+2025-11-20 05:54:01.984 [info] cwd: .
+2025-11-20 05:54:01.991 [info] Environments refresh finished (event): 30 milliseconds
+2025-11-20 05:54:01.991 [info] Environments refresh paths discovered: 30 milliseconds
+2025-11-20 05:54:01.993 [info] Environment refresh took 32 milliseconds
+2025-11-20 05:54:02.001 [info] > pyenv which python
+2025-11-20 05:54:02.001 [info] cwd: .
+2025-11-20 05:54:02.017 [info] Python interpreter path: /bin/python
+2025-11-20 05:54:03.070 [info] Starting Jedi language server for rakeshpudi43.
+2025-11-20 06:33:43.681 [info] Discover tests for workspace name: rakeshpudi43 - uri: /home/rakeshpudi43/accelerate-ai-lab3-starter/adk-agent/production_agent/agent.py
+2025-11-20 06:50:31.598 [info] Discover tests for workspace name: rakeshpudi43 - uri: /home/rakeshpudi43/.cache/uv/.tmpdw9EOo/numpy/f2py/setup.cfg

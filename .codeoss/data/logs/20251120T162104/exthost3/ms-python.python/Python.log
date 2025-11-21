@@ -1,0 +1,15 @@
+2025-11-20 16:23:11.462 [warning] Dir "/home/rakeshpudi43/Test/.pixi/envs" is not watchable (directory does not exist)
+2025-11-20 16:23:11.462 [info] Starting Environment refresh
+2025-11-20 16:23:11.462 [info] Starting Environment refresh
+2025-11-20 16:23:11.462 [info] > hatch env show --json
+2025-11-20 16:23:11.462 [info] cwd: .
+2025-11-20 16:23:11.468 [info] Environments refresh finished (event): 83 milliseconds
+2025-11-20 16:23:11.468 [info] Environments refresh finished (event): 81 milliseconds
+2025-11-20 16:23:11.468 [info] Environments refresh paths discovered: 83 milliseconds
+2025-11-20 16:23:11.468 [info] Environments refresh paths discovered: 81 milliseconds
+2025-11-20 16:23:11.470 [info] Environment refresh took 86 milliseconds
+2025-11-20 16:23:11.471 [info] Environment refresh took 84 milliseconds
+2025-11-20 16:23:11.475 [info] > pyenv which python
+2025-11-20 16:23:11.475 [info] cwd: .
+2025-11-20 16:23:11.494 [info] Python interpreter path: /bin/python
+2025-11-20 16:23:14.209 [info] Starting Jedi language server for Test.

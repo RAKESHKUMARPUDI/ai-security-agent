@@ -1,0 +1,445 @@
+2025-11-21 02:42:11.323 [info] [main] Log level: Info
+2025-11-21 02:42:11.324 [info] [main] Validating found git in: "git"
+2025-11-21 02:42:11.324 [info] [main] Using git "2.43.0" from "git"
+2025-11-21 02:42:11.324 [info] [Model][doInitialScan] Initial repository scan started
+2025-11-21 02:42:11.324 [info] > git rev-parse --show-toplevel [214ms]
+2025-11-21 02:42:11.324 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:11.324 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 02:42:11.324 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:11.324 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 02:42:11.324 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:11.325 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-21 02:42:11.325 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:11.377 [info] > git rev-parse --show-toplevel [46ms]
+2025-11-21 02:42:11.377 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:11.378 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-11-21 02:42:11.592 [info] > git rev-parse --show-toplevel [206ms]
+2025-11-21 02:42:11.592 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:15.022 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 02:42:15.022 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:42:25.409 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 02:42:25.409 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:44:50.011 [info] > git rev-parse --show-toplevel [11ms]
+2025-11-21 02:44:50.011 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:45:07.427 [info] > git rev-parse --show-toplevel [10ms]
+2025-11-21 02:45:07.427 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:45:24.326 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 02:45:24.326 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:46:01.408 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 02:46:01.408 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:50:44.134 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 02:50:44.134 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:50:55.031 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 02:50:55.031 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 02:53:53.657 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 02:53:53.657 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 03:00:35.670 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-21 03:00:35.670 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 03:00:42.476 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-21 03:00:42.476 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 03:46:50.996 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 03:46:50.996 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 03:47:51.777 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 03:47:51.778 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 04:03:33.161 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 04:03:33.161 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 04:22:43.367 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 04:22:43.367 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:00:33.819 [info] > git rev-parse --show-toplevel [2ms]
+2025-11-21 05:00:33.819 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:16:46.214 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 05:16:46.214 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:22:19.429 [info] > git rev-parse --show-toplevel [7ms]
+2025-11-21 05:22:19.429 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:36:50.927 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 05:36:50.927 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:37:14.330 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 05:37:14.330 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:39:02.289 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 05:39:02.289 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:42:41.555 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 05:42:41.555 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 05:56:15.116 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 05:56:15.116 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 06:20:30.403 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 06:20:30.403 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 06:39:09.647 [info] > git rev-parse --show-toplevel [4ms]
+2025-11-21 06:39:09.647 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 06:40:15.150 [info] > git rev-parse --show-toplevel [5ms]
+2025-11-21 06:40:15.150 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 06:42:57.066 [info] > git rev-parse --show-toplevel [3ms]
+2025-11-21 06:42:57.066 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-11-21 06:50:38.037 [info] > git rev-parse --show-toplevel [1ms]
+2025-11-21 06:50:38.081 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [29ms]
+2025-11-21 06:50:38.097 [info] [Model][openRepository] Opened repository (path): /home/rakeshpudi43/Test
+2025-11-21 06:50:38.097 [info] [Model][openRepository] Opened repository (real path): /home/rakeshpudi43/Test
+2025-11-21 06:50:38.097 [info] [Model][openRepository] Opened repository (kind): repository
+2025-11-21 06:50:38.115 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-21 06:50:38.131 [info] > git config --get commit.template [18ms]
+2025-11-21 06:50:38.133 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 06:50:38.134 [warning] [Git][getBranch] No such branch: master
+2025-11-21 06:50:38.166 [info] > git status -z -uall [16ms]
+2025-11-21 06:50:38.168 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-21 06:50:38.221 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [33ms]
+2025-11-21 06:50:38.221 [warning] [Git][getBranch] No such branch: master
+2025-11-21 06:50:38.222 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2025-11-21 06:50:38.223 [info] > git config --get commit.template [10ms]
+2025-11-21 06:50:38.239 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-21 06:50:38.240 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 06:50:38.241 [warning] [Git][getBranch] No such branch: master
+2025-11-21 06:50:38.273 [info] > git status -z -uall [18ms]
+2025-11-21 06:50:38.276 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-21 06:50:38.737 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 06:52:19.543 [info] [Git][getRemotes] No remotes found in the git config file
+2025-11-21 06:52:19.544 [info] > git config --get commit.template [14ms]
+2025-11-21 06:52:19.545 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 06:52:19.545 [warning] [Git][getBranch] No such branch: master
+2025-11-21 06:52:19.572 [info] > git status -z -uall [14ms]
+2025-11-21 06:52:19.573 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 06:52:20.155 [info] > git show --textconv :agent.py [67ms]
+2025-11-21 06:52:20.155 [info] > git show --textconv HEAD:agent.py [51ms]
+2025-11-21 06:52:20.156 [info] > git ls-files --stage -- agent.py [31ms]
+2025-11-21 06:52:20.209 [info] > git cat-file -s 143773539798881eeb0075e0af0ce979c9154ebf [27ms]
+2025-11-21 06:52:20.210 [info] > git ls-tree -l HEAD -- agent.py [58ms]
+2025-11-21 06:52:20.210 [info] fatal: Not a valid object name HEAD
+2025-11-21 06:52:20.226 [info] > git hash-object -t tree /dev/null [22ms]
+2025-11-21 06:52:20.227 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fagent.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-11-21 06:52:20.236 [info] > git hash-object -t tree /dev/null [11ms]
+2025-11-21 06:52:20.236 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fagent.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-11-21 07:02:19.483 [info] > git config --get commit.template [18ms]
+2025-11-21 07:02:19.485 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 07:02:19.532 [info] > git status -z -uall [32ms]
+2025-11-21 07:02:19.534 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2025-11-21 07:02:19.538 [info] > git ls-files --stage -- agent.py [6ms]
+2025-11-21 07:02:19.558 [info] > git cat-file -s 143773539798881eeb0075e0af0ce979c9154ebf [6ms]
+2025-11-21 07:02:19.635 [info] > git blame --root --incremental 425750cf4eaebfe2743a81c8fd2b8fc8c1767f7d -- agent.py [17ms]
+2025-11-21 07:02:19.638 [info] > git show --textconv :agent.py [4ms]
+2025-11-21 07:02:24.558 [info] > git config --get commit.template [4ms]
+2025-11-21 07:02:24.574 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:02:24.607 [info] > git status -z -uall [19ms]
+2025-11-21 07:02:24.609 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:04:57.191 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:09:27.845 [info] > git config --get commit.template [15ms]
+2025-11-21 07:09:27.846 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:09:27.880 [info] > git status -z -uall [20ms]
+2025-11-21 07:09:27.881 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-21 07:18:34.119 [info] > git config --get commit.template [3ms]
+2025-11-21 07:18:34.135 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:18:34.183 [info] > git status -z -uall [32ms]
+2025-11-21 07:18:34.184 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2025-11-21 07:18:34.203 [info] > git ls-files --stage -- agent.py [21ms]
+2025-11-21 07:18:34.218 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- agent.py [17ms]
+2025-11-21 07:18:34.221 [info] > git cat-file -s 143773539798881eeb0075e0af0ce979c9154ebf [4ms]
+2025-11-21 07:18:34.296 [info] > git show --textconv :agent.py [2ms]
+2025-11-21 07:18:34.925 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:18:39.235 [info] > git config --get commit.template [15ms]
+2025-11-21 07:18:39.236 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:18:39.263 [info] > git status -z -uall [13ms]
+2025-11-21 07:18:39.265 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:18:47.289 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-21 07:18:47.742 [info] > git config --get commit.template [14ms]
+2025-11-21 07:18:47.743 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:18:47.772 [info] > git status -z -uall [15ms]
+2025-11-21 07:18:47.774 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:19:07.250 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:07.769 [info] > git config --get commit.template [17ms]
+2025-11-21 07:19:07.771 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:19:07.807 [info] > git status -z -uall [20ms]
+2025-11-21 07:19:07.808 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 07:19:10.403 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:12.844 [info] > git config --get commit.template [14ms]
+2025-11-21 07:19:12.845 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:19:12.875 [info] > git status -z -uall [15ms]
+2025-11-21 07:19:12.876 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 07:19:17.897 [info] > git config --get commit.template [3ms]
+2025-11-21 07:19:17.913 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:19:17.941 [info] > git status -z -uall [14ms]
+2025-11-21 07:19:17.943 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 07:19:18.343 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:22.979 [info] > git config --get commit.template [15ms]
+2025-11-21 07:19:22.980 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:19:23.007 [info] > git status -z -uall [13ms]
+2025-11-21 07:19:23.009 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:19:40.494 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:41.012 [info] > git config --get commit.template [15ms]
+2025-11-21 07:19:41.012 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 07:19:41.039 [info] > git status -z -uall [14ms]
+2025-11-21 07:19:41.041 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:19:44.648 [info] > git show --textconv :ai-security-agent/agent.py [18ms]
+2025-11-21 07:19:44.649 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Fagent.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:19:44.650 [info] > git ls-files --stage -- ai-security-agent/agent.py [3ms]
+2025-11-21 07:19:44.650 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Fagent.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:19:44.726 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- ai-security-agent/agent.py [3ms]
+2025-11-21 07:19:44.726 [info] fatal: no such path ai-security-agent/agent.py in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 07:19:44.746 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:46.072 [info] > git config --get commit.template [15ms]
+2025-11-21 07:19:46.074 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 07:19:46.103 [info] > git status -z -uall [15ms]
+2025-11-21 07:19:46.103 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:19:48.703 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:51.138 [info] > git config --get commit.template [17ms]
+2025-11-21 07:19:51.140 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:19:51.173 [info] > git status -z -uall [18ms]
+2025-11-21 07:19:51.175 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:19:51.902 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:54.844 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:19:56.210 [info] > git config --get commit.template [17ms]
+2025-11-21 07:19:56.212 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:19:56.239 [info] > git status -z -uall [13ms]
+2025-11-21 07:19:56.241 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:19:57.579 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:21:28.752 [info] > git config --get commit.template [17ms]
+2025-11-21 07:21:28.754 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-11-21 07:21:28.785 [info] > git status -z -uall [18ms]
+2025-11-21 07:21:28.787 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:21:33.820 [info] > git config --get commit.template [16ms]
+2025-11-21 07:21:33.821 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:21:33.853 [info] > git status -z -uall [17ms]
+2025-11-21 07:21:33.856 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 07:54:52.042 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:55:58.458 [info] > git config --get commit.template [2ms]
+2025-11-21 07:55:58.477 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 07:55:58.510 [info] > git status -z -uall [16ms]
+2025-11-21 07:55:58.511 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 07:56:00.901 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:56:03.546 [info] > git config --get commit.template [17ms]
+2025-11-21 07:56:03.548 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 07:56:03.578 [info] > git status -z -uall [15ms]
+2025-11-21 07:56:03.580 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:56:13.210 [info] > git show --textconv :ai-security-agent/requirements.txt [15ms]
+2025-11-21 07:56:13.211 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/requirements.txt.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Frequirements.txt%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:13.212 [info] > git ls-files --stage -- ai-security-agent/requirements.txt [3ms]
+2025-11-21 07:56:13.212 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/requirements.txt.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Frequirements.txt%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:13.283 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- ai-security-agent/requirements.txt [2ms]
+2025-11-21 07:56:13.283 [info] fatal: no such path ai-security-agent/requirements.txt in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 07:56:14.353 [info] > git show --textconv :ai-security-agent/Procfile [17ms]
+2025-11-21 07:56:14.354 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/Procfile.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2FProcfile%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:14.355 [info] > git ls-files --stage -- ai-security-agent/Procfile [3ms]
+2025-11-21 07:56:14.355 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/Procfile.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2FProcfile%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:14.428 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- ai-security-agent/Procfile [2ms]
+2025-11-21 07:56:14.429 [info] fatal: no such path ai-security-agent/Procfile in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 07:56:15.412 [info] > git show --textconv :ai-security-agent/LICENSE [15ms]
+2025-11-21 07:56:15.412 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/LICENSE.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2FLICENSE%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:15.414 [info] > git ls-files --stage -- ai-security-agent/LICENSE [4ms]
+2025-11-21 07:56:15.415 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/LICENSE.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2FLICENSE%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:16.387 [info] > git show --textconv :ai-security-agent/firebase.json [17ms]
+2025-11-21 07:56:16.388 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/firebase.json.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Ffirebase.json%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:16.389 [info] > git ls-files --stage -- ai-security-agent/firebase.json [7ms]
+2025-11-21 07:56:16.389 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/firebase.json.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Ffirebase.json%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:22.288 [info] > git show --textconv :ai-security-agent/Dockerfile [18ms]
+2025-11-21 07:56:22.289 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:22.290 [info] > git ls-files --stage -- ai-security-agent/Dockerfile [3ms]
+2025-11-21 07:56:22.290 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:22.361 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- ai-security-agent/Dockerfile [2ms]
+2025-11-21 07:56:22.361 [info] fatal: no such path ai-security-agent/Dockerfile in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 07:56:26.659 [info] > git show --textconv :ai-security-agent/app.py [17ms]
+2025-11-21 07:56:26.660 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/app.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Fapp.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:26.660 [info] > git ls-files --stage -- ai-security-agent/app.py [3ms]
+2025-11-21 07:56:26.661 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/app.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Fapp.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:26.730 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- ai-security-agent/app.py [2ms]
+2025-11-21 07:56:26.730 [info] fatal: no such path ai-security-agent/app.py in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 07:56:36.514 [info] > git show --textconv :ai-security-agent/agent.py [18ms]
+2025-11-21 07:56:36.515 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Fagent.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:56:36.516 [info] > git ls-files --stage -- ai-security-agent/agent.py [3ms]
+2025-11-21 07:56:36.517 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/agent.py.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Fagent.py%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:58:52.983 [info] > git config --get commit.template [15ms]
+2025-11-21 07:58:52.985 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:58:53.015 [info] > git status -z -uall [16ms]
+2025-11-21 07:58:53.016 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 07:58:53.879 [info] > git show --textconv :ai-security-agent/frontend/.gitignore [20ms]
+2025-11-21 07:58:53.879 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/frontend/.gitignore.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Ffrontend%2F.gitignore%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:58:53.881 [info] > git ls-files --stage -- ai-security-agent/frontend/.gitignore [3ms]
+2025-11-21 07:58:53.882 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/ai-security-agent/frontend/.gitignore.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fai-security-agent%2Ffrontend%2F.gitignore%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 07:58:58.049 [info] > git config --get commit.template [15ms]
+2025-11-21 07:58:58.051 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:58:58.077 [info] > git status -z -uall [13ms]
+2025-11-21 07:58:58.079 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:59:02.282 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-21 07:59:18.326 [info] > git config --get commit.template [15ms]
+2025-11-21 07:59:18.326 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-21 07:59:18.359 [info] > git status -z -uall [18ms]
+2025-11-21 07:59:18.359 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:59:23.380 [info] > git config --get commit.template [2ms]
+2025-11-21 07:59:23.396 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:59:23.424 [info] > git status -z -uall [14ms]
+2025-11-21 07:59:23.425 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 07:59:28.458 [info] > git config --get commit.template [16ms]
+2025-11-21 07:59:28.459 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:59:28.492 [info] > git status -z -uall [18ms]
+2025-11-21 07:59:28.493 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 07:59:33.120 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-21 07:59:33.515 [info] > git config --get commit.template [3ms]
+2025-11-21 07:59:33.532 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:59:33.565 [info] > git status -z -uall [18ms]
+2025-11-21 07:59:33.566 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:59:38.600 [info] > git config --get commit.template [16ms]
+2025-11-21 07:59:38.601 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:59:38.632 [info] > git status -z -uall [17ms]
+2025-11-21 07:59:38.634 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:59:43.668 [info] > git config --get commit.template [16ms]
+2025-11-21 07:59:43.669 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:59:43.700 [info] > git status -z -uall [15ms]
+2025-11-21 07:59:43.702 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:59:48.721 [info] > git config --get commit.template [2ms]
+2025-11-21 07:59:48.737 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 07:59:48.764 [info] > git status -z -uall [13ms]
+2025-11-21 07:59:48.766 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 07:59:49.966 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 07:59:53.802 [info] > git config --get commit.template [17ms]
+2025-11-21 07:59:53.803 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 07:59:53.837 [info] > git status -z -uall [19ms]
+2025-11-21 07:59:53.838 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 07:59:56.998 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- ai-security-agent/frontend/.gitignore [3ms]
+2025-11-21 07:59:56.998 [info] fatal: no such path ai-security-agent/frontend/.gitignore in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 07:59:59.995 [info] > git check-ignore -v -z --stdin [3ms]
+2025-11-21 08:02:05.082 [info] > git config --get commit.template [2ms]
+2025-11-21 08:02:05.099 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-11-21 08:02:05.133 [info] > git status -z -uall [18ms]
+2025-11-21 08:02:05.134 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:03:03.894 [info] > git config --get commit.template [15ms]
+2025-11-21 08:03:03.895 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:03:03.927 [info] > git status -z -uall [17ms]
+2025-11-21 08:03:03.928 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-21 08:03:41.006 [info] > git config --get commit.template [15ms]
+2025-11-21 08:03:41.007 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:03:41.036 [info] > git status -z -uall [15ms]
+2025-11-21 08:03:41.038 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 08:04:05.719 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:04:06.193 [info] > git config --get commit.template [15ms]
+2025-11-21 08:04:06.196 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:04:06.226 [info] > git status -z -uall [16ms]
+2025-11-21 08:04:06.227 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 08:04:10.463 [info] > git show --textconv :frontend/index.html [30ms]
+2025-11-21 08:04:10.463 [info] > git ls-files --stage -- frontend/index.html [16ms]
+2025-11-21 08:04:10.463 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/frontend/index.html.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Ffrontend%2Findex.html%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 08:04:10.464 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/frontend/index.html.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Ffrontend%2Findex.html%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 08:04:10.464 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:04:10.540 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- frontend/index.html [3ms]
+2025-11-21 08:04:10.540 [info] fatal: no such path frontend/index.html in 16206443f8484c009c83032004e4c79e7c89e0bd
+2025-11-21 08:04:11.265 [info] > git config --get commit.template [17ms]
+2025-11-21 08:04:11.267 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:04:11.303 [info] > git status -z -uall [20ms]
+2025-11-21 08:04:11.304 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 08:06:12.168 [info] > git config --get commit.template [15ms]
+2025-11-21 08:06:12.169 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:06:12.203 [info] > git status -z -uall [20ms]
+2025-11-21 08:06:12.203 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 08:06:12.778 [info] > git show --textconv :Dockerfile [17ms]
+2025-11-21 08:06:12.780 [info] > git ls-files --stage -- Dockerfile [3ms]
+2025-11-21 08:06:12.799 [info] > git cat-file -s 4e9d65f5866c20e526e47cd4de258010adeeaad0 [3ms]
+2025-11-21 08:06:12.909 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- Dockerfile [3ms]
+2025-11-21 08:06:14.057 [info] > git show --textconv :app.py [14ms]
+2025-11-21 08:06:14.058 [info] > git ls-files --stage -- app.py [2ms]
+2025-11-21 08:06:14.075 [info] > git cat-file -s 51afce3195de3d01589d9729ca0d5344d07b52b9 [2ms]
+2025-11-21 08:06:14.155 [info] > git blame --root --incremental 16206443f8484c009c83032004e4c79e7c89e0bd -- app.py [3ms]
+2025-11-21 08:06:17.236 [info] > git config --get commit.template [15ms]
+2025-11-21 08:06:17.237 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:06:17.266 [info] > git status -z -uall [16ms]
+2025-11-21 08:06:17.266 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 08:06:43.144 [info] > git show --textconv :agent.py [19ms]
+2025-11-21 08:06:43.146 [info] > git ls-files --stage -- agent.py [3ms]
+2025-11-21 08:06:43.162 [info] > git cat-file -s 143773539798881eeb0075e0af0ce979c9154ebf [2ms]
+2025-11-21 08:10:18.734 [info] > git show --textconv :app.py [15ms]
+2025-11-21 08:10:18.735 [info] > git ls-files --stage -- app.py [2ms]
+2025-11-21 08:10:18.751 [info] > git cat-file -s 51afce3195de3d01589d9729ca0d5344d07b52b9 [2ms]
+2025-11-21 08:10:29.346 [info] > git show --textconv :agent.py [14ms]
+2025-11-21 08:10:29.347 [info] > git ls-files --stage -- agent.py [2ms]
+2025-11-21 08:10:29.364 [info] > git cat-file -s 143773539798881eeb0075e0af0ce979c9154ebf [3ms]
+2025-11-21 08:12:42.826 [info] > git config --get commit.template [16ms]
+2025-11-21 08:12:42.828 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:12:42.857 [info] > git status -z -uall [15ms]
+2025-11-21 08:12:42.859 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:12:51.269 [info] > git show --textconv :firebase.json [17ms]
+2025-11-21 08:12:51.270 [info] > git ls-files --stage -- firebase.json [2ms]
+2025-11-21 08:12:51.286 [info] > git cat-file -s 93fb369aff39f707e15c09542de480df00be53ee [1ms]
+2025-11-21 08:13:00.253 [info] > git show --textconv :public/firebase.json [17ms]
+2025-11-21 08:13:00.255 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/rakeshpudi43/Test/public/firebase.json.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fpublic%2Ffirebase.json%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 08:13:00.255 [info] > git ls-files --stage -- public/firebase.json [3ms]
+2025-11-21 08:13:00.256 [warning] [GitFileSystemProvider][stat] File not found - git:/home/rakeshpudi43/Test/public/firebase.json.git?%7B%22path%22%3A%22%2Fhome%2Frakeshpudi43%2FTest%2Fpublic%2Ffirebase.json%22%2C%22ref%22%3A%22%22%7D
+2025-11-21 08:13:00.355 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:13:00.859 [info] > git config --get commit.template [3ms]
+2025-11-21 08:13:00.879 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:13:00.914 [info] > git status -z -uall [18ms]
+2025-11-21 08:13:00.917 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-11-21 08:13:58.511 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [33ms]
+2025-11-21 08:13:59.004 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:14:00.503 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [4ms]
+2025-11-21 08:14:08.160 [info] > git clean -f -q -- frontend/index.html [2ms]
+2025-11-21 08:14:08.193 [info] > git config --get commit.template [17ms]
+2025-11-21 08:14:08.194 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:14:08.223 [info] > git status -z -uall [16ms]
+2025-11-21 08:14:08.224 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 08:14:08.925 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:14:09.336 [info] > git config --get commit.template [15ms]
+2025-11-21 08:14:09.338 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:14:09.365 [info] > git status -z -uall [13ms]
+2025-11-21 08:14:09.367 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:14:46.303 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [4ms]
+2025-11-21 08:14:55.744 [info] > git checkout -q -- public/index.html [4ms]
+2025-11-21 08:14:55.779 [info] > git config --get commit.template [18ms]
+2025-11-21 08:14:55.780 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-11-21 08:14:55.813 [info] > git status -z -uall [17ms]
+2025-11-21 08:14:55.815 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:14:56.911 [info] > git config --get commit.template [17ms]
+2025-11-21 08:14:56.913 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:14:56.943 [info] > git status -z -uall [17ms]
+2025-11-21 08:14:56.945 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:15:05.647 [info] > git config --get commit.template [3ms]
+2025-11-21 08:15:05.661 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:15:05.687 [info] > git status -z -uall [13ms]
+2025-11-21 08:15:05.688 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2025-11-21 08:15:06.386 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:15:24.593 [info] > git diff-tree -r --name-status -z --diff-filter=ADMR --find-renames=50% 425750cf4eaebfe2743a81c8fd2b8fc8c1767f7d 16206443f8484c009c83032004e4c79e7c89e0bd [3ms]
+2025-11-21 08:15:25.183 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:15:26.148 [info] > git diff-tree -r --name-status -z --diff-filter=ADMR --find-renames=50% 4b825dc642cb6eb9a060e54bf8d69288fbee4904 425750cf4eaebfe2743a81c8fd2b8fc8c1767f7d [3ms]
+2025-11-21 08:15:26.742 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:15:27.786 [info] > git check-ignore -v -z --stdin [2ms]
+2025-11-21 08:16:15.033 [info] > git config --get commit.template [16ms]
+2025-11-21 08:16:15.034 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:16:15.064 [info] > git status -z -uall [17ms]
+2025-11-21 08:16:15.066 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:16:20.102 [info] > git config --get commit.template [17ms]
+2025-11-21 08:16:20.103 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:16:20.145 [info] > git status -z -uall [25ms]
+2025-11-21 08:16:20.149 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-11-21 08:18:21.623 [info] > git config --get commit.template [13ms]
+2025-11-21 08:18:21.624 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2025-11-21 08:18:21.656 [info] > git status -z -uall [17ms]
+2025-11-21 08:18:21.658 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2025-11-21 08:20:50.545 [info] > git config --get commit.template [15ms]
+2025-11-21 08:20:50.547 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-11-21 08:20:50.577 [info] > git status -z -uall [15ms]
+2025-11-21 08:20:50.579 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]

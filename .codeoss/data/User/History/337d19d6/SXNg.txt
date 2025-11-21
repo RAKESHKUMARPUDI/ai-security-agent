@@ -1,0 +1,8 @@
+# Requirements for BigQuery, Vertex AI, and Pydantic
+google-cloud-bigquery
+google-cloud-aiplatform
+vertexai
+pydantic
+# Cloud Run needs a web server, Flask is a simple choice
+Flask
+Flask-Cors

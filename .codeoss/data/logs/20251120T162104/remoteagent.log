@@ -1,0 +1,37 @@
+2025-11-20 16:21:04.891 [info] 
+
+
+
+
+2025-11-20 16:21:04.921 [info] Extension host agent started.
+2025-11-20 16:21:08.880 [info] [127.0.0.1][4e5b0f50][ManagementConnection] New connection established.
+2025-11-20 16:21:08.979 [info] [127.0.0.1][6478b105][ExtensionHostConnection] New connection established.
+2025-11-20 16:21:09.792 [info] [127.0.0.1][6478b105][ExtensionHostConnection] <1250> Launched Extension Host Process.
+2025-11-20 16:22:38.791 [info] [127.0.0.1][4e5b0f50][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 16:22:38.932 [info] [127.0.0.1][6478b105][ExtensionHostConnection] <1250> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 16:22:41.663 [info] [127.0.0.1][f28f762d][ManagementConnection] New connection established.
+2025-11-20 16:22:41.702 [info] [127.0.0.1][61e2f3a6][ExtensionHostConnection] New connection established.
+2025-11-20 16:22:41.707 [info] [127.0.0.1][61e2f3a6][ExtensionHostConnection] <1728> Launched Extension Host Process.
+2025-11-20 16:23:03.548 [info] [127.0.0.1][f28f762d][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 16:23:05.556 [info] [127.0.0.1][b5f310d2][ManagementConnection] New connection established.
+2025-11-20 16:23:05.679 [info] [127.0.0.1][8686516f][ExtensionHostConnection] New connection established.
+2025-11-20 16:23:05.684 [info] [127.0.0.1][8686516f][ExtensionHostConnection] <1856> Launched Extension Host Process.
+2025-11-20 16:23:07.347 [info] [127.0.0.1][61e2f3a6][ExtensionHostConnection] <1728> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 16:23:48.970 [info] [127.0.0.1][b5f310d2][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 16:23:52.624 [info] [127.0.0.1][8686516f][ExtensionHostConnection] <1856> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 16:24:44.780 [info] [127.0.0.1][7303d270][ManagementConnection] New connection established.
+2025-11-20 16:24:44.973 [info] [127.0.0.1][a39ee76d][ExtensionHostConnection] New connection established.
+2025-11-20 16:24:44.978 [info] [127.0.0.1][a39ee76d][ExtensionHostConnection] <3097> Launched Extension Host Process.
+2025-11-20 17:18:52.943 [info] [127.0.0.1][a39ee76d][ExtensionHostConnection] The client has reconnected.
+2025-11-20 17:18:54.169 [info] [127.0.0.1][7303d270][ManagementConnection] The client has reconnected.
+2025-11-20 17:37:00.677 [info] [127.0.0.1][7303d270][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 17:37:00.844 [info] [127.0.0.1][a39ee76d][ExtensionHostConnection] <3097> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 17:37:05.479 [info] [127.0.0.1][ed58df80][ManagementConnection] New connection established.
+2025-11-20 17:37:05.483 [info] [127.0.0.1][3dcd1cbb][ExtensionHostConnection] New connection established.
+2025-11-20 17:37:05.487 [info] [127.0.0.1][3dcd1cbb][ExtensionHostConnection] <6048> Launched Extension Host Process.
+2025-11-20 19:32:38.309 [info] [127.0.0.1][ed58df80][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-11-20 19:32:38.500 [info] [127.0.0.1][3dcd1cbb][ExtensionHostConnection] <6048> Extension Host Process exited with code: 0, signal: null.
+2025-11-20 19:32:43.302 [info] [127.0.0.1][9cdc9a35][ManagementConnection] New connection established.
+2025-11-20 19:32:43.373 [info] [127.0.0.1][a6e50098][ExtensionHostConnection] New connection established.
+2025-11-20 19:32:43.376 [info] [127.0.0.1][a6e50098][ExtensionHostConnection] <8171> Launched Extension Host Process.
+2025-11-20 21:00:40.247 [info] [127.0.0.1][9cdc9a35][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

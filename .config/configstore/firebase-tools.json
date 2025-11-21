@@ -1,0 +1,59 @@
+{
+	"motd": {
+		"cloudBuildErrorAfter": 1594252800000,
+		"cloudBuildWarnAfter": 1590019200000,
+		"defaultNode10After": 1594252800000,
+		"minVersion": "3.0.5",
+		"node8DeploysDisabledAfter": 1613390400000,
+		"node8RuntimeDisabledAfter": 1615809600000,
+		"node8WarnAfter": 1600128000000,
+		"fetched": 1763663872239
+	},
+	"usage": true,
+	"analytics-uuid": "0b20ba30-32d8-47cf-92fa-ef3296993ef1",
+	"user": {
+		"iss": "accounts.google.com",
+		"azp": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"aud": "563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com",
+		"sub": "117849701755578394921",
+		"email": "rakeshpudi43@gmail.com",
+		"email_verified": true,
+		"at_hash": "GK2OJbmtm34VSpah0DtykQ",
+		"iat": 1763664959,
+		"exp": 1763668559
+	},
+	"tokens": {
+		"expires_at": 1763715289697,
+		"refresh_token": "1//0gyVEALKTFtSVCgYIARAAGBASNwF-L9IrQI3pTonIbsyqOCXTX9k9lCPRPHuFVB2_URxNUZDDML90sVyoUtAQBp4D7jnEmF3tjaY",
+		"scopes": [],
+		"access_token": "ya29.a0ATi6K2ugJjpd-1Trvir4s3F3St8NLdApntGWU6cSqgNPevsAjcD8fK1drlfgmg1CvMZkG1n0kVXHnGWYBCJdFnlk6vQfHgRY12vpoYB3Geaw9b_bWd3vXRrI2s-VDYaoc1e4qHgUimLn7S1YY5EBhl3ixj3bycDEWHVZVnL4NC6HbK9u-XTYPpTS1bXmTSwmHCW3j9noBQYspQaCgYKAakSARQSFQHGX2Mihx6Ry_xS8SxUxKBrDYI8AA0213",
+		"expires_in": 3599,
+		"scope": "https://www.googleapis.com/auth/firebase https://www.googleapis.com/auth/userinfo.email openid https://www.googleapis.com/auth/cloudplatformprojects.readonly https://www.googleapis.com/auth/cloud-platform",
+		"token_type": "Bearer",
+		"id_token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImE1NzMzYmJiZDgxOGFhNWRiMTk1MTk5Y2Q1NjhlNWQ2ODUxMzJkM2YiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJhY2NvdW50cy5nb29nbGUuY29tIiwiYXpwIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwiYXVkIjoiNTYzNTg0MzM1ODY5LWZncmhnbWQ0N2JxbmVraWo1aThiNXByMDNobzg0OWU2LmFwcHMuZ29vZ2xldXNlcmNvbnRlbnQuY29tIiwic3ViIjoiMTE3ODQ5NzAxNzU1NTc4Mzk0OTIxIiwiZW1haWwiOiJyYWtlc2hwdWRpNDNAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImF0X2hhc2giOiJFNEg5dWt4TldvSGxhTDJucERIY3N3IiwiaWF0IjoxNzYzNzExNjkwLCJleHAiOjE3NjM3MTUyOTB9.0pQp3NXE5tM8oW8MvdyPAsoB1o4z4Pu3TjfhiQGLS7wHS2IZveDaooxc4h5ILvbDN3Vg0GM2wyCBuBhcAVvM2KnfgPjR12CAId5a70cFLRWYEaTLjGWJpWBsA6VzNtNJkV2TGd1RPBmC08gebuULicMmA_bs6nBLfG-TRsiPY7jiaGDT6hcCfvyUtCM9co-TMoN7Dyf0YrJUPiXqX-vrNkBQkjWGJv59eiqev57C0NPBDku6GiqvcIMObIWML_3wn3QR9jcDLxsXYFkSb7qjYcyvhE6_hqPamjBLPgkX-GI8srReWqnYfyMzTPswKMP_Ds4EbEwnGAPiv-ZY0l1zJw"
+	},
+	"loginScopes": [
+		"email",
+		"openid",
+		"https://www.googleapis.com/auth/cloudplatformprojects.readonly",
+		"https://www.googleapis.com/auth/firebase",
+		"https://www.googleapis.com/auth/cloud-platform"
+	],
+	"activeProjects": {
+		"/home/rakeshpudi43/Test": "ai-poweredcybersecurityanalyst"
+	},
+	"emulator-analytics-clientId": "7e278130-8e5a-47d1-b2bb-7a7e2d7c6807",
+	"webconfig": {
+		"ai-poweredcybersecurityanalyst": {
+			"projectId": "ai-poweredcybersecurityanalyst",
+			"appId": "1:446425538478:web:aafd3cfc542ca4fccc323f",
+			"storageBucket": "ai-poweredcybersecurityanalyst.firebasestorage.app",
+			"apiKey": "AIzaSyCLznADwRPOru5PbiXdQMvBtfr4FTVf7D0",
+			"authDomain": "ai-poweredcybersecurityanalyst.firebaseapp.com",
+			"messagingSenderId": "446425538478",
+			"measurementId": "G-Z3QMY5HXW2",
+			"projectNumber": "446425538478",
+			"version": "2"
+		}
+	}
+}

@@ -1,0 +1,26 @@
+# Use an official Python runtime as a parent image
+# python:3.11-slim is a great choice for Cloud Run as it's lightweight
+FROM python:3.11-slim
+
+# Set environment variables
+# Set this to the port Cloud Run will expose
+ENV PORT 8080
+
+# Expose the port your app will run on
+EXPOSE 8080
+
+# Set the working directory in the container
+WORKDIR /app
+
+# Install dependencies: first copy requirements.txt and install
+# This step is optimized for Docker caching
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy the rest of your application code to the working directory
+COPY . /app
+
+# Run the app using gunicorn, the production web server.
+# The format is 'module_name:variable_name' (app.py : app instance)
+# The $PORT environment variable is set by Cloud Run.
+CMD exec gunicorn --bind 0.0.0.0:$PORT --workers 1 app:app

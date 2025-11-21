@@ -1,0 +1,4 @@
+2025-11-20 18:06:23.503 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "29"
+
+2025-11-20 18:51:24.134 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "56"
+

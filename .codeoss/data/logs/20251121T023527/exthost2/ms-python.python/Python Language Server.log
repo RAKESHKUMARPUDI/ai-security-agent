@@ -1,0 +1,101 @@
+2025-11-21 02:42:26.308 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1"
+
+2025-11-21 02:42:26.309 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "2"
+
+2025-11-21 02:44:51.029 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "11"
+
+2025-11-21 02:44:51.046 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "9"
+
+2025-11-21 02:45:07.429 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "20"
+
+2025-11-21 02:52:43.526 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "90"
+
+2025-11-21 03:47:22.191 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "139"
+
+2025-11-21 03:47:25.010 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 142 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///home/rakeshpudi43/Test/agent.py'), range=47:50-47:50, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi_language_server/server.py", line 577, in code_action
+    inline_refactoring = jedi_script.inline(*jedi_lines)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi/api/__init__.py", line 697, in inline
+    names = [d._name for d in self.get_references(line, column, include_builtins=True)]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (50) is not in a valid range (0-49) for line 48 ("        location='europe-west1' # 👈 ADD THIS LINE\n").
+
+2025-11-21 03:47:25.015 [info] [Error - 3:47:25 AM] Request textDocument/codeAction failed.
+2025-11-21 03:47:25.016 [info]   Message: ValueError: `column` parameter (50) is not in a valid range (0-49) for line 48 ("        location='europe-west1' # 👈 ADD THIS LINE\n").
+  Code: -32603 
+[object Object]
+2025-11-21 03:47:26.093 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 145 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///home/rakeshpudi43/Test/agent.py'), range=47:50-47:50, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi_language_server/server.py", line 577, in code_action
+    inline_refactoring = jedi_script.inline(*jedi_lines)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi/api/__init__.py", line 697, in inline
+    names = [d._name for d in self.get_references(line, column, include_builtins=True)]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (50) is not in a valid range (0-49) for line 48 ("        location='europe-west1' # 👈 ADD THIS LINE\n").
+
+2025-11-21 03:47:26.095 [info] [Error - 3:47:26 AM] Request textDocument/codeAction failed.
+2025-11-21 03:47:26.095 [info]   Message: ValueError: `column` parameter (50) is not in a valid range (0-49) for line 48 ("        location='europe-west1' # 👈 ADD THIS LINE\n").
+  Code: -32603 
+[object Object]
+2025-11-21 03:47:27.315 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 146 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///home/rakeshpudi43/Test/agent.py'), range=47:50-47:50, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+                                ^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi_language_server/server.py", line 577, in code_action
+    inline_refactoring = jedi_script.inline(*jedi_lines)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi/api/__init__.py", line 697, in inline
+    names = [d._name for d in self.get_references(line, column, include_builtins=True)]
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/lib/jedilsp/jedi/api/helpers.py", line 484, in wrapper
+    raise ValueError('`column` parameter (%d) is not in a valid range '
+ValueError: `column` parameter (50) is not in a valid range (0-49) for line 48 ("        location='europe-west1' # 👈 ADD THIS LINE\n").
+
+2025-11-21 03:47:27.316 [info] [Error - 3:47:27 AM] Request textDocument/codeAction failed.
+2025-11-21 03:47:27.316 [info]   Message: ValueError: `column` parameter (50) is not in a valid range (0-49) for line 48 ("        location='europe-west1' # 👈 ADD THIS LINE\n").
+  Code: -32603 
+[object Object]
+2025-11-21 03:47:54.322 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "167"
+
+2025-11-21 03:49:37.498 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "233"
+
+2025-11-21 03:49:44.986 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "259"
+
+2025-11-21 04:39:49.259 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "440"
+
+2025-11-21 04:40:38.556 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "498"
+
+2025-11-21 04:42:47.551 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "601"
+
+2025-11-21 04:42:51.287 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "614"
+
+2025-11-21 05:41:16.363 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "736"
+
+2025-11-21 05:41:16.679 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "737"
+
+2025-11-21 05:41:56.226 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "792"
+
+2025-11-21 06:43:26.065 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "849"
+
+2025-11-21 07:19:18.957 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "863"
+

@@ -1,0 +1,5 @@
+2025-11-20 09:39:22.653 [warning] Dir "/home/rakeshpudi43/.pixi/envs" is not watchable (directory does not exist)
+2025-11-20 09:39:22.653 [info] Python interpreter path: /bin/python
+2025-11-20 09:39:22.682 [info] > pyenv which python
+2025-11-20 09:39:22.683 [info] cwd: .
+2025-11-20 09:39:27.608 [info] Starting Jedi language server for rakeshpudi43.

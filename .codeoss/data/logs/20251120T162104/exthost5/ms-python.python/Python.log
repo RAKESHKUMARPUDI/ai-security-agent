@@ -1,0 +1,13 @@
+2025-11-20 17:37:08.531 [warning] Dir "/home/rakeshpudi43/Test/.pixi/envs" is not watchable (directory does not exist)
+2025-11-20 17:37:08.624 [info] Python interpreter path: /bin/python
+2025-11-20 17:37:08.961 [info] > pyenv which python
+2025-11-20 17:37:08.961 [info] cwd: .
+2025-11-20 17:37:15.233 [info] Starting Jedi language server for Test.
+2025-11-20 17:37:23.148 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 17:37:23.711 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 18:05:21.619 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 18:06:06.482 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 18:06:53.929 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 18:06:54.625 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 18:06:55.394 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
+2025-11-20 18:06:56.085 [info] Discover tests for workspace name: Test - uri: /home/rakeshpudi43/Test/agent.py
